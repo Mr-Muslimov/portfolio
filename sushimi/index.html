@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sushimi - демо-сайт sushi bar с меню, галереей и формой бронирования.">
+  <meta name="theme-color" content="#111411">
+  <title>Sushimi - sushi bar</title>
+  <link rel="stylesheet" href="styles.css?v=6">
+  <script src="script.js?v=6" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Sushimi, на главную">
+        <span class="logo-mark" aria-hidden="true">S</span>
+        <span class="logo-text">SUSHIMI<small>sushi bar</small></span>
+      </a>
+
+      <input class="nav-checkbox" type="checkbox" id="nav-checkbox" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">
+      <label class="nav-toggle" for="nav-checkbox" title="Меню" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <a href="#menu">Меню</a>
+        <a href="#about">О баре</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="button button-small header-cta" href="#booking">Забронировать</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container hero-content">
+        <p class="eyebrow">Sushi bar · демо-портфолио</p>
+        <h1>Sushimi<span>.</span></h1>
+        <p class="hero-lead">Суши, роллы и сеты для неторопливого вечера.</p>
+        <div class="hero-actions">
+          <a class="button" href="#menu">Смотреть меню</a>
+          <a class="button button-ghost" href="#booking">Забронировать стол</a>
+        </div>
+        <ul class="hero-features" aria-label="Особенности Sushimi">
+          <li><span>01</span> Роллы и nigiri</li>
+          <li><span>02</span> Сеты для компании</li>
+          <li><span>03</span> Атмосфера без суеты</li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#menu" aria-label="Перейти к меню">
+        <span class="scroll-hint-text">Листайте вниз</span>
+        <span class="scroll-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path d="M12 4v15M6 13l6 6 6-6" />
+          </svg>
+        </span>
+      </a>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Пример меню</p>
+            <h2>Выберите своё</h2>
+          </div>
+          <p class="section-note">Демо-состав блюд для прототипа. Названия и описания можно заменить на реальное меню.</p>
+        </div>
+
+        <div class="menu-filters" role="group" aria-label="Фильтр меню">
+          <button class="filter is-active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter" type="button" data-filter="rolls" aria-pressed="false">Роллы</button>
+          <button class="filter" type="button" data-filter="nigiri" aria-pressed="false">Nigiri</button>
+          <button class="filter" type="button" data-filter="sets" aria-pressed="false">Сеты</button>
+        </div>
+
+        <div class="dish-grid">
+          <article class="dish-card" data-category="rolls">
+            <div class="dish-image">
+              <img src="assets/rolls.jpg" alt="Роллы с лососем и авокадо" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Филадельфия</h3>
+                <p>Лосось, авокадо, сливочный сыр.</p>
+              </div>
+              <span class="dish-tag">Роллы</span>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="rolls">
+            <div class="dish-image">
+              <img src="assets/hero-sushi.jpg" alt="Ассорти суши на тарелке" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Калифорния</h3>
+                <p>Краб, авокадо, огурец, икра тобико.</p>
+              </div>
+              <span class="dish-tag">Роллы</span>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="nigiri">
+            <div class="dish-image">
+              <img src="assets/nigiri.jpg" alt="Nigiri с лососем" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Nigiri лосось</h3>
+                <p>Нежный лосось на рисе.</p>
+              </div>
+              <span class="dish-tag">Nigiri</span>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="nigiri">
+            <div class="dish-image">
+              <img src="assets/set.jpg" alt="Набор суши с nigiri" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Nigiri ассорти</h3>
+                <p>Несколько видов рыбы на выбор.</p>
+              </div>
+              <span class="dish-tag">Nigiri</span>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="sets">
+            <div class="dish-image">
+              <img src="assets/set.jpg" alt="Сет суши для компании" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Sushimi set</h3>
+                <p>Роллы и nigiri для общего стола.</p>
+              </div>
+              <span class="dish-tag">Сеты</span>
+            </div>
+          </article>
+
+          <article class="dish-card" data-category="sets">
+            <div class="dish-image">
+              <img src="assets/kitchen.jpg" alt="Суши и роллы на деревянной доске" loading="lazy">
+            </div>
+            <div class="dish-body">
+              <div>
+                <h3>Выбор шефа</h3>
+                <p>Демо-набор из сезонных позиций.</p>
+              </div>
+              <span class="dish-tag">Сеты</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img src="assets/kitchen.jpg" alt="Приготовление суши в ресторане" loading="lazy">
+          <div class="about-badge" aria-hidden="true">Sushimi<small>sushi bar</small></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">О баре</p>
+          <h2>Меньше суеты.<br>Больше вкуса.</h2>
+          <p>Sushimi - место, где суши подают без спешки, а стол накрывают так, будто гости уже дома.</p>
+          <ul class="about-list">
+            <li><span aria-hidden="true">✓</span> Роллы, nigiri и сеты</li>
+            <li><span aria-hidden="true">✓</span> Уютная атмосфера</li>
+            <li><span aria-hidden="true">✓</span> Стол для компании</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Галерея</p>
+            <h2>Sushimi в деталях</h2>
+          </div>
+          <p class="section-note">Нажмите на фотографию, чтобы рассмотреть её ближе.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-item-wide" type="button" data-full="assets/hero-sushi.jpg" aria-label="Открыть фотографию ассорти суши">
+            <img src="assets/hero-sushi.jpg" alt="Ассорти суши" loading="lazy">
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/rolls.jpg" aria-label="Открыть фотографию роллов">
+            <img src="assets/rolls.jpg" alt="Роллы с лососем" loading="lazy">
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/nigiri.jpg" aria-label="Открыть фотографию nigiri">
+            <img src="assets/nigiri.jpg" alt="Nigiri с лососем" loading="lazy">
+          </button>
+          <button class="gallery-item gallery-item-half" type="button" data-full="assets/set.jpg" aria-label="Открыть фотографию сета суши">
+            <img src="assets/set.jpg" alt="Сет суши" loading="lazy">
+          </button>
+          <button class="gallery-item gallery-item-half" type="button" data-full="assets/kitchen.jpg" aria-label="Открыть фотографию приготовления суши">
+            <img src="assets/kitchen.jpg" alt="Приготовление суши" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking-section" id="booking">
+      <div class="container">
+        <div class="booking-wrap">
+          <div class="booking-copy">
+            <p class="eyebrow">Бронирование</p>
+            <h2>Стол ждёт</h2>
+            <p>Оставьте заявку на ужин вдвоём или соберите компанию за большим столом.</p>
+            <p class="form-note">Это демо-форма. Данные никуда не отправляются.</p>
+          </div>
+
+          <form class="booking-form" id="booking-form" novalidate>
+            <div class="form-row">
+              <label>
+                <span>Имя</span>
+                <input type="text" name="name" autocomplete="name" placeholder="Как к вам обращаться?" required>
+              </label>
+              <label>
+                <span>Телефон</span>
+                <input type="tel" name="phone" autocomplete="tel" inputmode="tel" placeholder="+7 999 123 45-67" required>
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                <span>Дата</span>
+                <input type="date" name="date" required>
+              </label>
+              <label>
+                <span>Время</span>
+                <select name="time" required>
+                  <option value="" selected disabled>Выберите</option>
+                  <option>10:00</option>
+                  <option>11:00</option>
+                  <option>12:00</option>
+                  <option>13:00</option>
+                  <option>14:00</option>
+                  <option>15:00</option>
+                  <option>16:00</option>
+                  <option>17:00</option>
+                  <option>18:00</option>
+                  <option>19:00</option>
+                  <option>20:00</option>
+                  <option>21:00</option>
+                  <option>22:00</option>
+                  <option>23:00</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              <span>Гостей</span>
+              <select name="guests" required>
+                <option value="" selected disabled>Выберите количество</option>
+                <option>2 гостя</option>
+                <option>3 гостя</option>
+                <option>4 гостя</option>
+                <option>5 гостей</option>
+                <option>Больше 5 гостей</option>
+              </select>
+            </label>
+            <button class="button button-dark" type="submit">Проверить заявку</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contacts">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="Sushimi, на главную">
+          <span class="logo-mark" aria-hidden="true">S</span>
+          <span class="logo-text">SUSHIMI<small>sushi bar</small></span>
+        </a>
+        <p>Демо-сайт ресторана sushi bar.</p>
+      </div>
+      <div>
+        <h3>Навигация</h3>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="#menu">Меню</a>
+          <a href="#about">О баре</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#booking">Бронирование</a>
+        </nav>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <p>Это демо-версия сайта для портфолио.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Sushimi. Прототип.</span>
+      <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Фотографии: Unsplash</a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Просмотр фотографии">
+    <button class="lightbox-close" type="button" aria-label="Закрыть просмотр">×</button>
+    <img src="assets/hero-sushi.jpg" alt="Увеличенная фотография блюда">
+  </dialog>
+</body>
+</html>
