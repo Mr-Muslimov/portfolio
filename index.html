@@ -3,69 +3,145 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Портфолио сайтов и прототипов. Sushimi и места для будущих проектов.">
   <title>Портфолио</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: Arial, sans-serif;
-      background: #111411;
-      color: #f5f5f0;
-    }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-    }
-    main {
-      width: min(640px, calc(100% - 40px));
-    }
-    h1 {
-      font-size: clamp(2rem, 6vw, 4rem);
-      margin: 0 0 16px;
-    }
-    p {
-      color: #b9c0b8;
-      line-height: 1.6;
-    }
-    ul {
-      list-style: none;
-      padding: 0;
-      margin: 32px 0 0;
-    }
-    li {
-      border-top: 1px solid #2b332c;
-    }
-    a {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      padding: 20px 0;
-      color: #f5f5f0;
-      text-decoration: none;
-    }
-    a:hover,
-    a:focus {
-      color: #9be15d;
-    }
-    span {
-      color: #9be15d;
-    }
-  </style>
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <main>
-    <p>Демо-проекты</p>
-    <h1>Портфолио</h1>
-    <p>Каждый проект лежит в отдельной папке в ветке portfolio.</p>
-    <ul>
-      <li>
-        <a href="sushimi/">
-          <strong>Sushimi</strong>
-          <span>Открыть сайт</span>
-        </a>
-      </li>
-    </ul>
+  <a class="skip-link" href="#projects">Перейти к проектам</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Портфолио, на главную">
+        <span class="brand-mark" aria-hidden="true">П</span>
+        <span>Портфолио</span>
+      </a>
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#projects">Проекты</a>
+        <a href="#about">О портфолио</a>
+      </nav>
+      <a class="header-cta" href="sushimi/">Открыть Sushimi</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Сайты и прототипы</p>
+          <h1>Проекты с характером.</h1>
+          <p class="hero-lead">Здесь собраны мои сайты. Нажмите на проект, чтобы открыть его, или загляните вперёд: новые работы появятся здесь.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Смотреть проекты</a>
+            <a class="button button-secondary" href="sushimi/">Открыть Sushimi</a>
+          </div>
+          <ul class="hero-meta" aria-label="Состояние портфолио">
+            <li><strong>01</strong><span>опубликованный проект</span></li>
+            <li><strong>02</strong><span>места для новых работ</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-card art-card-back"></div>
+          <div class="art-card art-card-front">
+            <div class="art-dots"><span></span><span></span><span></span></div>
+            <div class="art-image"></div>
+            <div class="art-lines"><span></span><span></span><span></span></div>
+          </div>
+          <div class="art-badge">Новые проекты<br>уже в планах</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Избранное</p>
+            <h2>Проекты</h2>
+          </div>
+          <p>Каждая карточка ведёт к сайту или показывает место для будущей работы.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <a class="project-preview" href="sushimi/" aria-label="Открыть сайт Sushimi">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-address">mr-muslimov.github.io/portfolio/sushimi/</span>
+              </div>
+              <div class="sushimi-preview">
+                <img src="sushimi/assets/hero-sushi.jpg" alt="Предпросмотр сайта Sushimi с фотографией суши" loading="lazy">
+                <div class="preview-overlay">
+                  <span class="preview-logo">SUSHIMI</span>
+                  <strong>Суши без спешки.</strong>
+                  <span class="preview-button">Смотреть меню</span>
+                </div>
+              </div>
+            </a>
+            <div class="project-body">
+              <div>
+                <p class="project-kicker">Сайт ресторана</p>
+                <h3>Sushimi</h3>
+                <p>Демо-сайт суши-бара с меню, галереей и формой бронирования.</p>
+              </div>
+              <a class="project-link" href="sushimi/">Открыть проект</a>
+            </div>
+            <ul class="project-tags" aria-label="Технологии">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="project-card project-card-placeholder">
+            <div class="placeholder-preview" aria-hidden="true">
+              <span>Скоро</span>
+            </div>
+            <div class="project-body">
+              <div>
+                <p class="project-kicker">Будущий проект</p>
+                <h3>Новый сайт</h3>
+                <p>Здесь появится следующий проект портфолио.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-card-placeholder">
+            <div class="placeholder-preview placeholder-preview-alt" aria-hidden="true">
+              <span>Скоро</span>
+            </div>
+            <div class="project-body">
+              <div>
+                <p class="project-kicker">Будущий проект</p>
+                <h3>Ещё одна идея</h3>
+                <p>Место для следующего сайта или приложения.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">О портфолио</p>
+          <h2>Место для новых идей.</h2>
+        </div>
+        <p>Сайт собирается как общая витрина проектов. Когда появится следующий проект, его карточка появится здесь же.</p>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">П</span>
+        <span>Портфолио</span>
+      </a>
+      <p>Сайты, прототипы и новые идеи.</p>
+    </div>
+  </footer>
 </body>
 </html>
