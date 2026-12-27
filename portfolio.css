@@ -619,6 +619,83 @@ h2 {
   outline-offset: 3px;
 }
 
+.project-shot {
+  position: relative;
+  overflow: hidden;
+  min-height: 260px;
+  border-radius: 16px;
+  aspect-ratio: 16 / 10;
+}
+
+.project-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.vibrant-shot {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, #312e81, #6c63ff);
+}
+
+.vibrant-mock {
+  width: 82%;
+  padding: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  box-shadow: 0 18px 40px rgba(23, 32, 51, 0.25);
+}
+
+.vibrant-mock-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-weight: 700;
+}
+
+.vibrant-mock > small {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.vibrant-mock > strong {
+  display: block;
+  margin: 4px 0 16px;
+  font-size: 1.8rem;
+}
+
+.vibrant-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.vibrant-grid span {
+  padding: 10px 8px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  font-size: 0.7rem;
+}
+
+@media (max-width: 520px) {
+  .project-shot {
+    min-height: 220px;
+    aspect-ratio: 4 / 5;
+  }
+
+  .vibrant-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .vibrant-mock > strong {
+    font-size: 1.4rem;
+  }
+}
+
 @media (max-width: 800px) {
   .site-nav {
     display: none;

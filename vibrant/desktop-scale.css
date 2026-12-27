@@ -1,0 +1,52 @@
+@media (min-width: 701px) {
+  body { font-size: 16px; }
+  .site-header { height: 82px; padding-left: 5vw; padding-right: 5vw; }
+  .brand { font-size: 24px; }
+  .nav-links { gap: 34px; font-size: 13px; }
+  .nav-cta { padding: 12px 17px; font-size: 12px; }
+  .hero { min-height: 760px; padding-top: 185px; padding-bottom: 110px; }
+  .eyebrow, .kicker { font-size: 11px; }
+  .hero h1 { font-size: 58px; letter-spacing: -2px; }
+  .hero-text { font-size: 16px; }
+  .button { padding: 13px 19px; font-size: 13px; }
+  .dashboard-window { width: min(1120px, 89vw); height: 390px; margin-top: 90px; }
+  .window-bar { height: 44px; padding: 15px 19px; }
+  .window-bar i { width: 6px; height: 6px; }
+  .mini-tabs { font-size: 8px; gap: 28px; }
+  .dashboard-body { padding: 28px 38px; }
+  .dashboard-label { font-size: 12px; margin-bottom: 17px; }
+  .balance-card { height: 84px; padding: 20px 18px; }
+  .balance-card small, .float-card small { font-size: 9px; }
+  .balance-card strong, .float-card strong { font-size: 20px; }
+  .balance-card em { font-size: 7px; }
+  .chart-panel { font-size: 9px; margin-top: 24px; }
+  .float-card { padding: 16px; }
+  .savings-card { width: 150px; height: 90px; }
+  .wallet-card { width: 155px; height: 62px; }
+  .total-card { width: 155px; height: 82px; }
+  .logo-strip { height: 82px; gap: 58px; font-size: 16px; }
+  .features { padding-top: 135px; }
+  .feature-row { min-height: 340px; gap: 110px; }
+  .feature-copy h2, .download h2 { font-size: 30px; }
+  .feature-copy > p:not(.kicker) { font-size: 13px; line-height: 1.65; max-width: 380px; }
+  .feature-art { height: 265px; }
+  .art-window { width: 300px; height: 190px; padding: 19px; }
+  .download { min-height: 260px; padding: 50px 64px; }
+  .download-screen { height: 260px; margin: -50px -64px -50px 0; padding: 32px; }
+  .testimonials { padding-top: 145px; }
+  .section-heading h2 { font-size: 30px; }
+  .section-heading > p:last-child { font-size: 13px; }
+  .testimonial-grid { gap: 16px; margin-top: 62px; }
+  .testimonial-grid article { min-height: 160px; padding: 20px; }
+  .testimonial-grid article p { font-size: 12px; line-height: 1.6; }
+  .person { font-size: 11px; }
+  .person small { font-size: 8px; }
+  .pricing { padding-top: 72px; }
+  .price-card { width: 310px; min-height: 315px; padding: 32px 28px; }
+  .price-card h3 { font-size: 15px; }
+  .price-card > p { font-size: 11px; }
+  .price { font-size: 30px; }
+  .check-list { font-size: 11px; }
+  .site-footer { padding-left: 5vw; padding-right: 5vw; }
+  .footer-top nav { font-size: 11px; }
+}

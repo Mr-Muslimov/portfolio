@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Портфолио сайтов и прототипов. Sushimi и места для будущих проектов.">
+  <meta name="description" content="Портфолио сайтов и прототипов: Sushimi, Trendy Cookies и Vibrant.">
   <title>Портфолио</title>
   <link rel="stylesheet" href="portfolio.css">
 </head>
@@ -20,7 +20,7 @@
         <a href="#projects">Проекты</a>
         <a href="#about">О портфолио</a>
       </nav>
-      <a class="header-cta" href="sushimi/">Открыть Sushimi</a>
+      <a class="header-cta" href="#projects">Проекты</a>
     </div>
   </header>
 
@@ -30,14 +30,14 @@
         <div class="hero-copy">
           <p class="eyebrow">Сайты и прототипы</p>
           <h1>Проекты с характером.</h1>
-          <p class="hero-lead">Здесь собраны мои сайты. Нажмите на проект, чтобы открыть его, или загляните вперёд: новые работы появятся здесь.</p>
+          <p class="hero-lead">Здесь собраны мои сайты: Sushimi, Trendy Cookies и Vibrant. Нажмите на проект, чтобы открыть его.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">Смотреть проекты</a>
-            <a class="button button-secondary" href="sushimi/">Открыть Sushimi</a>
+            <a class="button button-secondary" href="vibrant/">Открыть Vibrant</a>
           </div>
           <ul class="hero-meta" aria-label="Состояние портфолио">
-            <li><strong>01</strong><span>опубликованный проект</span></li>
-            <li><strong>02</strong><span>места для новых работ</span></li>
+            <li><strong>03</strong><span>проекта в портфолио</span></li>
+            <li><strong>01</strong><span>место для новой работы</span></li>
           </ul>
         </div>
 
@@ -60,7 +60,7 @@
             <p class="eyebrow">Избранное</p>
             <h2>Проекты</h2>
           </div>
-          <p>Каждая карточка ведёт к сайту или показывает место для будущей работы.</p>
+          <p>Каждая карточка ведёт к сайту проекта.</p>
         </div>
 
         <div class="project-grid">
@@ -94,30 +94,68 @@
             </ul>
           </article>
 
-          <article class="project-card project-card-placeholder">
-            <div class="placeholder-preview" aria-hidden="true">
-              <span>Скоро</span>
-            </div>
+          <article class="project-card">
+            <a class="project-preview" href="trendy-cookies/" aria-label="Открыть сайт Trendy Cookies">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-address">mr-muslimov.github.io/portfolio/trendy-cookies/</span>
+              </div>
+              <div class="project-shot">
+                <img src="trendy-cookies/images/love.png" alt="Предпросмотр сайта Trendy Cookies с печеньем" loading="lazy">
+                <div class="preview-overlay">
+                  <span class="preview-logo">TRENDY COOKIES</span>
+                  <strong>Магия вкуса в каждой крошке</strong>
+                  <span class="preview-button">Заказать</span>
+                </div>
+              </div>
+            </a>
             <div class="project-body">
               <div>
-                <p class="project-kicker">Будущий проект</p>
-                <h3>Новый сайт</h3>
-                <p>Здесь появится следующий проект портфолио.</p>
+                <p class="project-kicker">Сайт пекарни</p>
+                <h3>Trendy Cookies</h3>
+                <p>Лендинг пекарни с каталогом печенья и формой заказа.</p>
               </div>
+              <a class="project-link" href="trendy-cookies/">Открыть проект</a>
             </div>
+            <ul class="project-tags" aria-label="Технологии">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
           </article>
 
-          <article class="project-card project-card-placeholder">
-            <div class="placeholder-preview placeholder-preview-alt" aria-hidden="true">
-              <span>Скоро</span>
-            </div>
+          <article class="project-card">
+            <a class="project-preview" href="vibrant/" aria-label="Открыть сайт Vibrant">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-address">mr-muslimov.github.io/portfolio/vibrant/</span>
+              </div>
+              <div class="project-shot vibrant-shot">
+                <div class="vibrant-mock" aria-hidden="true">
+                  <div class="vibrant-mock-top"><span>vibrant.</span><small>Dashboard</small></div>
+                  <small>Total balance</small>
+                  <strong>$13,289.00</strong>
+                  <div class="vibrant-grid">
+                    <span>Income $2,350</span>
+                    <span>Outcome $5,620</span>
+                    <span>Savings $2,380</span>
+                  </div>
+                </div>
+              </div>
+            </a>
             <div class="project-body">
               <div>
-                <p class="project-kicker">Будущий проект</p>
-                <h3>Ещё одна идея</h3>
-                <p>Место для следующего сайта или приложения.</p>
+                <p class="project-kicker">Финансовый лендинг</p>
+                <h3>Vibrant</h3>
+                <p>Адаптивный лендинг для финансового пространства.</p>
               </div>
+              <a class="project-link" href="vibrant/">Открыть проект</a>
             </div>
+            <ul class="project-tags" aria-label="Технологии">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
           </article>
         </div>
       </div>
@@ -129,7 +167,7 @@
           <p class="eyebrow">О портфолио</p>
           <h2>Место для новых идей.</h2>
         </div>
-        <p>Сайт собирается как общая витрина проектов. Когда появится следующий проект, его карточка появится здесь же.</p>
+        <p>Сейчас здесь три проекта. Когда появится следующий, его карточка появится здесь же.</p>
       </div>
     </section>
   </main>

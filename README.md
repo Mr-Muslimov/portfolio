@@ -10,12 +10,25 @@
 
 [Открыть сайт Sushimi](https://mr-muslimov.github.io/portfolio/sushimi/)
 
+## Trendy Cookies
+
+Лендинг пекарни с каталогом печенья и формой заказа.
+
+[![Предпросмотр Trendy Cookies](trendy-cookies/images/love.png)](https://mr-muslimov.github.io/portfolio/trendy-cookies/)
+
+[Открыть сайт Trendy Cookies](https://mr-muslimov.github.io/portfolio/trendy-cookies/)
+
+## Vibrant
+
+Статичный адаптивный лендинг для финансового пространства.
+
+[Открыть сайт Vibrant](https://mr-muslimov.github.io/portfolio/vibrant/)
+
 ## Будущие проекты
 
 | Проект | Статус |
 | --- | --- |
 | Новый сайт | Скоро |
-| Ещё одна идея | Скоро |
 
 ## Структура репозитория
 
@@ -23,6 +36,8 @@
 index.html          Главная страница портфолио
 portfolio.css       Оформление портфолио
 sushimi/            Сайт Sushimi
+trendy-cookies/     Сайт Trendy Cookies
+vibrant/            Сайт Vibrant
 ```
 
 ## Технологии
@@ -33,4 +48,6 @@ HTML, CSS, JavaScript, GitHub Pages.
 
 - [Портфолио](https://mr-muslimov.github.io/portfolio/)
 - [Sushimi](https://mr-muslimov.github.io/portfolio/sushimi/)
+- [Trendy Cookies](https://mr-muslimov.github.io/portfolio/trendy-cookies/)
+- [Vibrant](https://mr-muslimov.github.io/portfolio/vibrant/)
 - [Репозиторий на GitHub](https://github.com/Mr-Muslimov/portfolio)
