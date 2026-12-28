@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 900" role="img" aria-labelledby="title desc">
+  <title id="title">Композиция из керамики «Тёплого круга»</title>
+  <desc id="desc">Натюрморт на терракотовом фоне: большая тарелка, кувшин, ваза с сухими ветвями, песочная кружка и стопка пиал.</desc>
+  <defs>
+    <linearGradient id="heroTable" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8d452e"/>
+      <stop offset="1" stop-color="#6e3222"/>
+    </linearGradient>
+    <radialGradient id="heroPlate" cx=".34" cy=".28" r=".85">
+      <stop offset="0" stop-color="#fbf0dc"/>
+      <stop offset=".62" stop-color="#e6d1b0"/>
+      <stop offset="1" stop-color="#c3a27a"/>
+    </radialGradient>
+    <radialGradient id="heroOlive" cx=".38" cy=".3" r=".82">
+      <stop offset="0" stop-color="#7f886a"/>
+      <stop offset=".58" stop-color="#616b51"/>
+      <stop offset="1" stop-color="#434c3a"/>
+    </radialGradient>
+    <linearGradient id="heroVase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#df916d"/>
+      <stop offset=".4" stop-color="#bc5e40"/>
+      <stop offset="1" stop-color="#883825"/>
+    </linearGradient>
+    <linearGradient id="heroJug" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#416676"/>
+      <stop offset=".48" stop-color="#264756"/>
+      <stop offset="1" stop-color="#142e3b"/>
+    </linearGradient>
+    <linearGradient id="heroMug" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e5cb"/>
+      <stop offset=".55" stop-color="#dcc29c"/>
+      <stop offset="1" stop-color="#ba9168"/>
+    </linearGradient>
+    <linearGradient id="heroBowl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f4e3c8"/>
+      <stop offset="1" stop-color="#c6a278"/>
+    </linearGradient>
+    <clipPath id="heroVaseClip">
+      <path d="M478 430 L532 430 C528 462 540 486 566 520 C620 586 622 684 580 742 C554 780 456 780 430 742 C388 684 390 586 444 520 C470 486 482 462 478 430 Z"/>
+    </clipPath>
+    <clipPath id="heroJugClip">
+      <path d="M278 562 C280 596 270 612 244 646 C204 700 214 792 270 818 C310 838 366 836 398 810 C446 770 436 680 402 634 C380 606 374 588 378 562 Z"/>
+    </clipPath>
+    <clipPath id="heroMugClip">
+      <path d="M80 680 C84 730 78 786 104 818 C124 842 180 842 200 816 C224 786 218 730 222 680 Z"/>
+    </clipPath>
+    <clipPath id="heroBowlClip">
+      <path d="M500 782 C508 830 548 850 590 850 C634 850 672 830 680 782 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- мягкое солнечное пятно и орбита -->
+  <circle cx="624" cy="186" r="74" fill="none" stroke="#f7dfc0" stroke-width="2.5" opacity=".4"/>
+  <circle cx="624" cy="186" r="46" fill="#f8ddba" opacity=".18"/>
+
+  <!-- сухие ветви -->
+  <g fill="none" stroke="#334238" stroke-width="5" stroke-linecap="round">
+    <path d="M505 522 C512 430 500 330 548 240 C585 170 600 120 625 62"/>
+    <path d="M542 255 C510 200 468 170 430 144"/>
+    <path d="M560 206 C595 196 634 164 664 132"/>
+    <path d="M520 340 C478 310 448 286 408 276"/>
+    <path d="M593 146 C566 112 548 92 540 58"/>
+    <path d="M575 185 C604 108 644 88 690 76"/>
+    <path d="M607 112 C628 96 658 88 680 42"/>
+  </g>
+  <g fill="#4a5a46">
+    <path d="M0 0 C12 -15 32 -15 48 0 C32 14 12 14 0 0Z" transform="translate(618 72) rotate(-64)"/>
+    <path d="M0 0 C12 -13 28 -13 42 0 C28 12 12 12 0 0Z" transform="translate(628 90) rotate(22)" fill="#67735a"/>
+    <path d="M0 0 C12 -14 30 -14 46 0 C30 13 12 13 0 0Z" transform="translate(648 126) rotate(-24)" fill="#3d4d3e"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(666 102) rotate(18)" fill="#768064"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(682 70) rotate(-35)" fill="#57664f"/>
+    <path d="M0 0 C12 -13 28 -13 42 0 C28 12 12 12 0 0Z" transform="translate(536 234) rotate(-128)" fill="#58664f"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(512 190) rotate(48)" fill="#768064"/>
+    <path d="M0 0 C12 -13 28 -13 42 0 C28 12 12 12 0 0Z" transform="translate(478 170) rotate(-150)" fill="#3e4e40"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(446 157) rotate(38)" fill="#69745b"/>
+    <path d="M0 0 C10 -12 24 -12 36 0 C24 11 10 11 0 0Z" transform="translate(424 140) rotate(-150)" fill="#59684f"/>
+    <path d="M0 0 C11 -12 26 -12 40 0 C26 12 11 12 0 0Z" transform="translate(566 198) rotate(-12)" fill="#3c4c3e"/>
+    <path d="M0 0 C10 -12 24 -12 36 0 C24 11 10 11 0 0Z" transform="translate(598 174) rotate(26)" fill="#6e7a60"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(634 150) rotate(-22)" fill="#52614b"/>
+    <path d="M0 0 C10 -12 24 -12 36 0 C24 11 10 11 0 0Z" transform="translate(512 330) rotate(-142)" fill="#59684f"/>
+    <path d="M0 0 C10 -12 24 -12 36 0 C24 11 10 11 0 0Z" transform="translate(466 302) rotate(54)" fill="#7c8468"/>
+    <path d="M0 0 C10 -12 26 -12 38 0 C26 11 10 11 0 0Z" transform="translate(552 88) rotate(140)" fill="#667359"/>
+    <path d="M0 0 C10 -12 24 -12 36 0 C24 11 10 11 0 0Z" transform="translate(604 112) rotate(42)" fill="#405043"/>
+  </g>
+
+  <!-- большая тарелка на заднем плане -->
+  <g transform="rotate(-8 214 538)">
+    <circle cx="228" cy="552" r="170" fill="#5f2c1e" opacity=".28"/>
+    <path d="M214 372 C310 368 383 440 384 538 C388 638 314 714 218 716 C120 720 44 646 44 544 C40 446 118 372 214 372Z" fill="url(#heroPlate)"/>
+    <circle cx="214" cy="544" r="142" fill="none" stroke="#b4573b" stroke-width="21"/>
+    <circle cx="214" cy="544" r="163" fill="none" stroke="#f9ebd5" stroke-width="3" stroke-dasharray="2 11" stroke-linecap="round" opacity=".75"/>
+    <circle cx="214" cy="544" r="115" fill="#d9c09b"/>
+    <circle cx="214" cy="544" r="108" fill="url(#heroOlive)"/>
+    <circle cx="214" cy="544" r="90" fill="none" stroke="#efddc1" stroke-width="2.6" stroke-dasharray="1 11" stroke-linecap="round" opacity=".8"/>
+    <circle cx="214" cy="544" r="40" fill="none" stroke="#f0dfc4" stroke-width="3" opacity=".8"/>
+    <circle cx="214" cy="544" r="22" fill="#b95a3d"/>
+    <path d="M90 458 C122 414 168 392 218 392" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" opacity=".36"/>
+    <path d="M82 650 C112 688 152 704 190 708" fill="none" stroke="#70462f" stroke-width="14" stroke-linecap="round" opacity=".14"/>
+    <g fill="#d4dac5" opacity=".65">
+      <circle cx="156" cy="602" r="3.3"/><circle cx="262" cy="480" r="2.8"/><circle cx="284" cy="604" r="3"/><circle cx="172" cy="466" r="2.6"/>
+    </g>
+  </g>
+
+  <!-- деревянная столешница -->
+  <path d="M0 744 C170 708 574 694 760 728 L760 900 L0 900 Z" fill="url(#heroTable)"/>
+  <path d="M0 744 C170 708 574 694 760 728" fill="none" stroke="#b06145" stroke-width="13" opacity=".62"/>
+  <path d="M40 812 C190 786 410 778 702 790" fill="none" stroke="#5d2a1c" stroke-width="4" opacity=".3" stroke-linecap="round"/>
+
+  <!-- ваза с ветвями -->
+  <path d="M448 550 C372 526 368 654 442 644" fill="none" stroke="#7e3523" stroke-width="29" stroke-linecap="round"/>
+  <path d="M448 550 C372 526 368 654 442 644" fill="none" stroke="#b65b3e" stroke-width="19" stroke-linecap="round"/>
+  <path d="M562 550 C638 526 642 654 568 644" fill="none" stroke="#7e3523" stroke-width="29" stroke-linecap="round"/>
+  <path d="M562 550 C638 526 642 654 568 644" fill="none" stroke="#ae5438" stroke-width="19" stroke-linecap="round"/>
+  <path d="M478 430 L532 430 C528 462 540 486 566 520 C620 586 622 684 580 742 C554 780 456 780 430 742 C388 684 390 586 444 520 C470 486 482 462 478 430 Z" fill="url(#heroVase)"/>
+  <g clip-path="url(#heroVaseClip)">
+    <path d="M470 446 C468 480 446 508 424 538 C394 584 394 660 418 706" fill="none" stroke="#f7c9aa" stroke-width="22" opacity=".3" stroke-linecap="round"/>
+    <path d="M542 470 C552 506 576 538 586 592 C590 660 572 712 552 754" fill="none" stroke="#5d2417" stroke-width="30" opacity=".24" stroke-linecap="round"/>
+    <g fill="none" stroke="#f2c7a4" stroke-width="4.5" stroke-linecap="round" opacity=".64">
+      <path d="M404 694 C440 716 566 720 616 690"/>
+      <path d="M412 724 C452 748 562 750 606 718"/>
+      <path d="M438 752 C472 770 546 772 578 748"/>
+    </g>
+    <g fill="#682b1b" opacity=".46">
+      <circle cx="462" cy="602" r="3"/><circle cx="548" cy="640" r="2.8"/><circle cx="592" cy="596" r="2.4"/><circle cx="486" cy="496" r="2"/><circle cx="506" cy="676" r="2.5"/>
+    </g>
+    <g fill="#ffdfc4" opacity=".55">
+      <circle cx="436" cy="620" r="2.4"/><circle cx="534" cy="556" r="2"/><circle cx="572" cy="688" r="2.5"/><circle cx="478" cy="744" r="2"/>
+    </g>
+  </g>
+  <ellipse cx="505" cy="430" rx="34" ry="11" fill="#edcaa9"/>
+  <ellipse cx="505" cy="430" rx="25" ry="6.5" fill="#6e3524"/>
+
+  <!-- кобальтовый кувшин -->
+  <path d="M390 622 C472 606 476 728 398 742" fill="none" stroke="#142c38" stroke-width="34" stroke-linecap="round"/>
+  <path d="M390 622 C472 606 476 728 398 742" fill="none" stroke="#2a4b5a" stroke-width="25" stroke-linecap="round"/>
+  <path d="M394 620 C448 612 452 690 402 718" fill="none" stroke="#87a9b6" stroke-width="4.5" stroke-linecap="round" opacity=".38"/>
+  <path d="M278 562 C280 596 270 612 244 646 C204 700 214 792 270 818 C310 838 366 836 398 810 C446 770 436 680 402 634 C380 606 374 588 378 562 Z" fill="url(#heroJug)"/>
+  <g clip-path="url(#heroJugClip)">
+    <path d="M292 576 C294 614 278 636 256 664 C228 704 230 766 264 800" fill="none" stroke="#9bc0cd" stroke-width="18" opacity=".26" stroke-linecap="round"/>
+    <path d="M366 592 C380 636 410 672 408 746 C406 786 390 812 368 828" fill="none" stroke="#061721" stroke-width="28" opacity=".3" stroke-linecap="round"/>
+    <path d="M238 694 C276 712 330 694 374 708 C398 716 416 708 438 696" fill="none" stroke="#efdfc7" stroke-width="6.5" stroke-linecap="round"/>
+    <path d="M244 716 C280 732 334 714 376 728 C398 736 412 728 430 718" fill="none" stroke="#e8bd9c" stroke-width="3" stroke-linecap="round" opacity=".72"/>
+    <g fill="#f6e8d2" opacity=".85">
+      <circle cx="286" cy="654" r="3"/><circle cx="350" cy="766" r="2.8"/><circle cx="302" cy="770" r="2.4"/><circle cx="378" cy="668" r="2.5"/>
+    </g>
+    <g fill="#9dc1cd" opacity=".5">
+      <circle cx="328" cy="650" r="2"/><circle cx="258" cy="756" r="2.2"/><circle cx="404" cy="748" r="2"/><circle cx="332" cy="804" r="1.8"/>
+    </g>
+    <path d="M246 800 C286 828 356 832 406 792 L406 850 L246 850 Z" fill="#0d2430" opacity=".4"/>
+  </g>
+  <ellipse cx="328" cy="562" rx="51" ry="14" fill="#ead8bd"/>
+  <ellipse cx="328" cy="562" rx="39" ry="9" fill="#17313e"/>
+  <path d="M285 584 C302 600 356 600 373 584" fill="none" stroke="#e9d8be" stroke-width="4" opacity=".45"/>
+
+  <!-- стопка пиал -->
+  <path d="M500 782 C508 830 548 850 590 850 C634 850 672 830 680 782 Z" fill="#a94c33"/>
+  <g clip-path="url(#heroBowlClip)">
+    <path d="M512 786 C524 822 552 836 590 836" fill="none" stroke="#da8b65" stroke-width="12" opacity=".36" stroke-linecap="round"/>
+    <path d="M650 790 C646 814 630 834 612 842" fill="none" stroke="#6f2b1c" stroke-width="16" opacity=".24" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="590" cy="782" rx="90" ry="20" fill="#f0d8ba"/>
+  <ellipse cx="590" cy="782" rx="76" ry="14" fill="#7e3726"/>
+  <path d="M530 748 C538 784 562 798 592 798 C622 798 646 784 654 748 Z" fill="url(#heroBowl)"/>
+  <path d="M540 756 C550 778 568 788 590 788" fill="none" stroke="#fff8ec" stroke-width="9" opacity=".5" stroke-linecap="round"/>
+  <ellipse cx="592" cy="748" rx="62" ry="14" fill="#f7ecdc"/>
+  <ellipse cx="592" cy="748" rx="51" ry="9.5" fill="#294957"/>
+  <path d="M556 752 C572 762 612 762 630 750" fill="none" stroke="#ecdcc4" stroke-width="3" opacity=".45"/>
+
+  <!-- песочная кружка на переднем плане -->
+  <path d="M90 704 C34 690 28 792 96 806" fill="none" stroke="#9f7852" stroke-width="36" stroke-linecap="round"/>
+  <path d="M90 704 C34 690 28 792 96 806" fill="none" stroke="#d8ba92" stroke-width="27" stroke-linecap="round"/>
+  <path d="M86 702 C48 700 44 762 88 788" fill="none" stroke="#fff1da" stroke-width="4.5" stroke-linecap="round" opacity=".5"/>
+  <path d="M80 680 C84 730 78 786 104 818 C124 842 180 842 200 816 C224 786 218 730 222 680 Z" fill="url(#heroMug)"/>
+  <g clip-path="url(#heroMugClip)">
+    <path d="M92 686 C96 736 90 790 114 820" fill="none" stroke="#fff3df" stroke-width="15" opacity=".36" stroke-linecap="round"/>
+    <path d="M208 700 C206 750 202 794 184 826" fill="none" stroke="#815a3c" stroke-width="20" opacity=".16" stroke-linecap="round"/>
+    <path d="M72 814 C104 832 188 836 230 808 L230 850 L72 850 Z" fill="#d3b694"/>
+    <g fill="none" stroke="#a94c32" stroke-width="4.2" stroke-linecap="round">
+      <circle cx="150" cy="764" r="14" fill="#b25539" stroke="none"/>
+      <path d="M150 740v-9M150 797v-9M126 764h-9M183 764h-9M133 747l-7-6M174 788l-7-6M167 747l7-6M126 788l7-6"/>
+    </g>
+    <g fill="#8b6546" opacity=".48">
+      <circle cx="113" cy="724" r="2.2"/><circle cx="184" cy="712" r="2.4"/><circle cx="202" cy="776" r="2"/><circle cx="108" cy="790" r="1.8"/>
+    </g>
+  </g>
+  <ellipse cx="151" cy="680" rx="72" ry="19" fill="#ecd7b8"/>
+  <ellipse cx="151" cy="680" rx="72" ry="19" fill="none" stroke="#b1573a" stroke-width="7"/>
+  <ellipse cx="151" cy="679" rx="58" ry="12.5" fill="#91452f"/>
+  <ellipse cx="142" cy="676" rx="32" ry="5.5" fill="#d58b69" opacity=".45"/>
+
+  <!-- маленькие тёплые искры -->
+  <g fill="none" stroke="#f9e4c8" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M94 314v18M85 323h18"/>
+    <path d="M684 362v14M677 369h14"/>
+    <circle cx="654" cy="474" r="3.5" fill="#f9e4c8" stroke="none"/>
+  </g>
+</svg>

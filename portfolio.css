@@ -687,6 +687,11 @@ h2 {
     aspect-ratio: 4 / 5;
   }
 
+  .project-shot--wide {
+    min-height: 0;
+    aspect-ratio: 16 / 10;
+  }
+
   .vibrant-grid {
     grid-template-columns: 1fr;
   }

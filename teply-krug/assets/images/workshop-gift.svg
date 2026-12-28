@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-labelledby="title desc">
+  <title id="title">Подарочный сертификат</title>
+  <desc id="desc">Красивый конверт с подарочной картой и терракотовой лентой.</desc>
+  <defs>
+    <linearGradient id="envPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf1e1"/>
+      <stop offset="1" stop-color="#dfc8a8"/>
+    </linearGradient>
+    <linearGradient id="giftCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d47c59"/>
+      <stop offset="1" stop-color="#a5472f"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="96" r="78" fill="#f5ead9" opacity=".1"/>
+  <circle cx="200" cy="96" r="92" fill="none" stroke="#f5ead9" stroke-width="2" stroke-dasharray="2 10" stroke-linecap="round" opacity=".4"/>
+  <ellipse cx="206" cy="164" rx="110" ry="13" fill="#0b1d25" opacity=".3"/>
+  <g transform="rotate(-7 200 94)">
+    <rect x="136" y="28" width="128" height="94" rx="8" fill="url(#giftCard)"/>
+    <circle cx="200" cy="64" r="18" fill="none" stroke="#f8e9d2" stroke-width="3"/>
+    <path d="M200 48v32M184 64h32" stroke="#f8e9d2" stroke-width="2" opacity=".6"/>
+    <path d="M158 96 C182 86 218 104 242 92" fill="none" stroke="#f3d8bd" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <path d="M108 78 L200 126 L292 78 L292 152 C292 161 285 168 276 168 L124 168 C115 168 108 161 108 152 Z" fill="url(#envPaper)"/>
+  <path d="M108 82 L200 132 L292 82 L292 92 L200 142 L108 92 Z" fill="#cbb18f" opacity=".45"/>
+  <path d="M108 152 L170 112 L200 132 L230 112 L292 152 L276 168 L124 168 Z" fill="#f2e5d2"/>
+  <path d="M108 78 L200 126 L292 78" fill="none" stroke="#fff8ee" stroke-width="3" opacity=".65" stroke-linejoin="round"/>
+  <path d="M200 48 C188 34 166 40 172 56 C178 68 200 72 200 72 C200 72 222 68 228 56 C234 40 212 34 200 48Z" fill="#b65437"/>
+  <path d="M200 52 L200 128" stroke="#b65437" stroke-width="12"/>
+  <path d="M200 52 L200 128" stroke="#dc8a64" stroke-width="4" opacity=".6"/>
+  <g fill="none" stroke="#f8ebd9" stroke-width="3" stroke-linecap="round" opacity=".85">
+    <path d="M88 58v14M81 65h14"/><path d="M314 50v12M308 56h12"/><circle cx="330" cy="116" r="3" fill="#f8ebd9" stroke="none"/>
+  </g>
+</svg>

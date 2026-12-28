@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030b12"/>
+      <stop offset="0.7" stop-color="#071927"/>
+      <stop offset="1" stop-color="#0b2233"/>
+    </linearGradient>
+    <linearGradient id="aurora1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dffc4" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#7dffc4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2fd6a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aurora2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ac8ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5ac8ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#5ac8ff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="stars" cx="0.5" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#e9f5ef" stop-opacity="0.9"/>
+      <stop offset="0.06" stop-color="#e9f5ef" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#sky)"/>
+
+  <!-- звёзды -->
+  <g fill="#e9f5ef">
+    <circle cx="60" cy="50" r="1.4" opacity="0.8"/>
+    <circle cx="140" cy="90" r="1" opacity="0.6"/>
+    <circle cx="230" cy="40" r="1.6" opacity="0.9"/>
+    <circle cx="330" cy="70" r="1" opacity="0.5"/>
+    <circle cx="420" cy="36" r="1.4" opacity="0.8"/>
+    <circle cx="520" cy="80" r="1" opacity="0.6"/>
+    <circle cx="590" cy="44" r="1.6" opacity="0.9"/>
+    <circle cx="90" cy="130" r="1" opacity="0.5"/>
+    <circle cx="480" cy="120" r="1.2" opacity="0.7"/>
+    <circle cx="370" cy="110" r="1" opacity="0.5"/>
+  </g>
+
+  <!-- сияние -->
+  <path d="M-20 190 C 120 60, 260 230, 400 90 S 640 160, 680 100 L 680 210 C 560 260, 460 150, 340 230 S 120 260, -20 240 Z" fill="url(#aurora1)"/>
+  <path d="M-20 150 C 160 40, 300 190, 460 70 S 640 120, 680 80 L 680 150 C 540 200, 420 120, 300 190 S 100 210, -20 190 Z" fill="url(#aurora2)"/>
+  <path d="M60 210 C 180 120, 320 250, 470 130 S 640 180, 660 150 L 660 200 C 520 250, 400 170, 280 240 S 140 260, 60 250 Z" fill="url(#aurora1)" opacity="0.6"/>
+
+  <!-- дальний берег -->
+  <path d="M0 300 L90 280 L180 296 L280 272 L390 294 L500 276 L640 296 L640 420 L0 420 Z" fill="#08182a"/>
+
+  <!-- домики Териберки -->
+  <g>
+    <g transform="translate(150 300)">
+      <rect x="0" y="18" width="46" height="30" fill="#123047"/>
+      <path d="M-4 18 L23 2 L50 18 Z" fill="#1a3c55"/>
+      <rect x="8" y="26" width="8" height="8" fill="#ffb454" opacity="0.9"/>
+      <rect x="28" y="26" width="8" height="8" fill="#ffd9a0" opacity="0.7"/>
+    </g>
+    <g transform="translate(230 292)">
+      <rect x="0" y="14" width="38" height="26" fill="#0d2434"/>
+      <path d="M-4 14 L19 0 L42 14 Z" fill="#16374e"/>
+      <rect x="7" y="21" width="7" height="7" fill="#ffb454" opacity="0.85"/>
+      <rect x="24" y="21" width="7" height="7" fill="#ffd9a0" opacity="0.6"/>
+    </g>
+    <g transform="translate(330 306)">
+      <rect x="0" y="12" width="34" height="22" fill="#123047"/>
+      <path d="M-4 12 L17 0 L38 12 Z" fill="#1a3c55"/>
+      <rect x="6" y="18" width="6" height="6" fill="#ffb454" opacity="0.8"/>
+    </g>
+    <g transform="translate(430 296)">
+      <rect x="0" y="16" width="42" height="28" fill="#0d2434"/>
+      <path d="M-4 16 L21 2 L46 16 Z" fill="#16374e"/>
+      <rect x="8" y="23" width="7" height="7" fill="#ffd9a0" opacity="0.75"/>
+      <rect x="26" y="23" width="7" height="7" fill="#ffb454" opacity="0.85"/>
+    </g>
+  </g>
+
+  <!-- сосны -->
+  <g fill="#061420">
+    <path d="M80 340 l16 -54 l16 54 z M90 310 l6 -22 l6 22 z"/>
+    <path d="M540 336 l18 -60 l18 60 z M552 302 l6 -24 l6 24 z"/>
+    <path d="M590 344 l14 -46 l14 46 z M598 318 l5 -18 l5 18 z"/>
+  </g>
+
+  <!-- снежная земля -->
+  <path d="M0 360 C 160 344, 320 372, 480 356 S 640 364, 640 356 L 640 420 L 0 420 Z" fill="#0e2637"/>
+  <path d="M0 388 C 200 376, 420 396, 640 384 L 640 420 L 0 420 Z" fill="#123047" opacity="0.7"/>
+</svg>

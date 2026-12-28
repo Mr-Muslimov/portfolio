@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Чашка «Первый снег»</title>
+  <desc id="desc">Молочно-белая чашка с кобальтовой каймой, крапинками и маленьким зимним узором.</desc>
+  <defs>
+    <linearGradient id="snowBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset=".55" stop-color="#eee5d5"/>
+      <stop offset="1" stop-color="#cdbfaa"/>
+    </linearGradient>
+    <linearGradient id="snowHandle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf5e9"/>
+      <stop offset="1" stop-color="#d3c5b0"/>
+    </linearGradient>
+    <linearGradient id="snowInside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c3744"/>
+      <stop offset="1" stop-color="#315867"/>
+    </linearGradient>
+    <clipPath id="snowClip">
+      <path d="M116 164 C124 246 120 312 150 352 C178 388 242 388 270 352 C300 312 296 246 304 164 Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="214" cy="400" rx="138" ry="17" fill="#3a241a" opacity=".15"/>
+  <path d="M298 190 C364 170 380 264 300 286" fill="none" stroke="#bfae97" stroke-width="36" stroke-linecap="round"/>
+  <path d="M298 190 C364 170 380 264 300 286" fill="none" stroke="url(#snowHandle)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M306 190 C348 184 360 242 306 268" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+  <path d="M116 164 C124 246 120 312 150 352 C178 388 242 388 270 352 C300 312 296 246 304 164 Z" fill="url(#snowBody)"/>
+  <g clip-path="url(#snowClip)">
+    <path d="M132 162 C140 246 138 316 162 362" fill="none" stroke="#ffffff" stroke-width="18" opacity=".65" stroke-linecap="round"/>
+    <path d="M286 190 C288 256 282 318 260 366" fill="none" stroke="#a99983" stroke-width="20" opacity=".22" stroke-linecap="round"/>
+    <path d="M112 384 C164 396 254 396 306 374 L306 420 L112 420 Z" fill="#263f4c"/>
+    <g fill="#315362" opacity=".78">
+      <circle cx="150" cy="216" r="2.4"/><circle cx="172" cy="294" r="2.7"/><circle cx="252" cy="230" r="2.1"/>
+      <circle cx="274" cy="312" r="2.4"/><circle cx="154" cy="338" r="1.8"/><circle cx="232" cy="360" r="2.2"/>
+      <circle cx="283" cy="202" r="1.7"/><circle cx="202" cy="218" r="1.6"/>
+    </g>
+    <g fill="#a5452d" opacity=".65">
+      <circle cx="164" cy="258" r="2"/><circle cx="258" cy="342" r="1.9"/><circle cx="272" cy="268" r="1.7"/><circle cx="142" cy="298" r="1.5"/>
+    </g>
+    <g fill="none" stroke="#2b4d5d" stroke-width="3.2" stroke-linecap="round">
+      <path d="M176 326 C188 304 214 310 216 286 C218 268 239 262 246 276"/>
+      <path d="M199 297 C192 288 184 284 178 286 M212 292 C216 280 224 274 233 274 M219 275 C211 267 209 258 211 250"/>
+      <circle cx="246" cy="276" r="3" fill="#b2553a" stroke="none"/>
+    </g>
+    <path d="M123 300 C155 314 175 300 198 306" fill="none" stroke="#f7f1e7" stroke-width="8" opacity=".6" stroke-linecap="round"/>
+  </g>
+  <ellipse cx="210" cy="164" rx="96" ry="25" fill="#f6eedf"/>
+  <ellipse cx="210" cy="164" rx="96" ry="25" fill="none" stroke="#294957" stroke-width="7"/>
+  <ellipse cx="210" cy="163" rx="82" ry="18" fill="url(#snowInside)"/>
+  <path d="M143 170 C170 188 250 188 277 170" fill="none" stroke="#294957" stroke-width="3" opacity=".6"/>
+  <ellipse cx="190" cy="159" rx="45" ry="7" fill="#7aa0ad" opacity=".35"/>
+</svg>

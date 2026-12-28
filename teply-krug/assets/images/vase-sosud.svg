@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Ваза «Сосуд»</title>
+  <desc id="desc">Высокая скульптурная ваза из обожжённой глины с двумя небольшими ручками и резным узором.</desc>
+  <defs>
+    <linearGradient id="vaseBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#db8b67"/>
+      <stop offset=".42" stop-color="#bb5d3f"/>
+      <stop offset="1" stop-color="#883825"/>
+    </linearGradient>
+    <linearGradient id="vaseHandle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c0694a"/>
+      <stop offset="1" stop-color="#8d3d28"/>
+    </linearGradient>
+    <linearGradient id="vaseInside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#632e20"/>
+      <stop offset="1" stop-color="#9b4a33"/>
+    </linearGradient>
+    <clipPath id="vaseClip">
+      <path d="M176 78 L244 78 C240 112 250 142 276 176 C320 234 326 322 286 374 C254 412 166 412 134 374 C94 322 100 234 144 176 C170 142 180 112 176 78 Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="214" cy="407" rx="116" ry="16" fill="#3a241a" opacity=".16"/>
+  <path d="M146 244 C78 224 74 340 148 332" fill="none" stroke="#813623" stroke-width="28" stroke-linecap="round"/>
+  <path d="M146 244 C78 224 74 340 148 332" fill="none" stroke="url(#vaseHandle)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M274 244 C342 224 346 340 272 332" fill="none" stroke="#813623" stroke-width="28" stroke-linecap="round"/>
+  <path d="M274 244 C342 224 346 340 272 332" fill="none" stroke="url(#vaseHandle)" stroke-width="19" stroke-linecap="round"/>
+  <path d="M150 248 C104 238 98 310 134 326" fill="none" stroke="#efb08f" stroke-width="4" stroke-linecap="round" opacity=".38"/>
+  <path d="M176 78 L244 78 C240 112 250 142 276 176 C320 234 326 322 286 374 C254 412 166 412 134 374 C94 322 100 234 144 176 C170 142 180 112 176 78 Z" fill="url(#vaseBody)"/>
+  <g clip-path="url(#vaseClip)">
+    <path d="M166 88 C166 126 152 154 128 188 C98 232 94 300 118 350" fill="none" stroke="#f6c5a4" stroke-width="22" opacity=".3" stroke-linecap="round"/>
+    <path d="M252 112 C266 154 292 200 298 264 C300 314 286 352 264 382" fill="none" stroke="#5f2619" stroke-width="32" opacity=".25" stroke-linecap="round"/>
+    <path d="M168 92 C172 126 158 156 136 184" fill="none" stroke="#ffe0c5" stroke-width="7" opacity=".32" stroke-linecap="round"/>
+    <g fill="none" stroke="#f1c5a2" stroke-width="4" stroke-linecap="round" opacity=".62">
+      <path d="M126 300 C160 322 260 326 298 298"/>
+      <path d="M122 326 C164 348 258 352 300 322"/>
+      <path d="M136 354 C174 372 250 374 286 350"/>
+      <path d="M158 380 C188 392 234 392 264 380"/>
+    </g>
+    <g fill="none" stroke="#f2d2b5" stroke-width="3" stroke-linecap="round" opacity=".55">
+      <path d="M160 188 C186 202 232 202 260 188"/>
+      <path d="M158 198 C188 212 230 212 262 198" stroke-dasharray="3 10"/>
+    </g>
+    <g fill="#6f301f" opacity=".48">
+      <circle cx="162" cy="250" r="2.8"/><circle cx="234" cy="280" r="2.3"/><circle cx="272" cy="228" r="2.8"/><circle cx="194" cy="164" r="2"/><circle cx="150" cy="352" r="2.5"/><circle cx="242" cy="366" r="2.1"/><circle cx="218" cy="112" r="1.7"/>
+    </g>
+    <g fill="#ffdfc4" opacity=".55">
+      <circle cx="186" cy="226" r="2.2"/><circle cx="262" cy="270" r="2.5"/><circle cx="224" cy="338" r="2.2"/><circle cx="166" cy="296" r="1.8"/><circle cx="228" cy="174" r="1.9"/><circle cx="204" cy="88" r="1.8"/>
+    </g>
+    <path d="M116 388 C170 414 262 416 310 378 L310 424 L112 424 Z" fill="#74301f" opacity=".45"/>
+  </g>
+  <ellipse cx="210" cy="78" rx="40" ry="12" fill="#ebc7a7"/>
+  <ellipse cx="210" cy="78" rx="29" ry="7.5" fill="url(#vaseInside)"/>
+  <path d="M174 80 C190 91 232 91 246 80" fill="none" stroke="#7a3524" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+</svg>

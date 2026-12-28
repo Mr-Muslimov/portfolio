@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Кружка «Тихий вечер»</title>
+  <desc id="desc">Глубоко-синяя кружка с кобальтовой глазурью, светлой каймой и волнистой ручной росписью.</desc>
+  <defs>
+    <linearGradient id="nightBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b5d6c"/>
+      <stop offset=".5" stop-color="#254553"/>
+      <stop offset="1" stop-color="#172f3c"/>
+    </linearGradient>
+    <linearGradient id="nightHandle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a5c6b"/>
+      <stop offset="1" stop-color="#1c3745"/>
+    </linearGradient>
+    <linearGradient id="nightInside" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#132a36"/>
+      <stop offset="1" stop-color="#2b4d5c"/>
+    </linearGradient>
+    <clipPath id="nightClip">
+      <path d="M102 150 C108 228 98 318 134 374 C162 411 280 411 300 362 C323 304 312 222 318 150 Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="218" cy="404" rx="148" ry="17" fill="#3a241a" opacity=".16"/>
+  <path d="M108 196 C34 172 16 292 104 308" fill="none" stroke="#152d3a" stroke-width="40" stroke-linecap="round"/>
+  <path d="M108 196 C34 172 16 292 104 308" fill="none" stroke="url(#nightHandle)" stroke-width="31" stroke-linecap="round"/>
+  <path d="M98 198 C48 194 37 258 84 290" fill="none" stroke="#7fa0ad" stroke-width="5" stroke-linecap="round" opacity=".38"/>
+  <path d="M102 150 C108 228 98 318 134 374 C162 411 280 411 300 362 C323 304 312 222 318 150 Z" fill="url(#nightBody)"/>
+  <g clip-path="url(#nightClip)">
+    <path d="M118 142 C124 244 116 322 144 388" fill="none" stroke="#92b6c3" stroke-width="16" opacity=".26" stroke-linecap="round"/>
+    <path d="M286 170 C294 252 292 324 270 392" fill="none" stroke="#071821" stroke-width="24" opacity=".32" stroke-linecap="round"/>
+    <path d="M94 382 C154 392 266 402 326 372 L326 422 L94 422 Z" fill="#c7a47d"/>
+    <path d="M94 382 C154 392 266 402 326 372" fill="none" stroke="#7d5e43" stroke-width="4" opacity=".5"/>
+    <path d="M99 238 C136 256 170 224 210 238 C250 252 282 252 322 230" fill="none" stroke="#f0dfc3" stroke-width="6" stroke-linecap="round"/>
+    <path d="M104 258 C140 274 176 244 212 258 C250 272 284 272 320 250" fill="none" stroke="#e9c09f" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+    <g fill="#f5e8d1" opacity=".85">
+      <circle cx="146" cy="200" r="3"/><circle cx="190" cy="318" r="2.6"/><circle cx="260" cy="206" r="2.7"/>
+      <circle cx="276" cy="328" r="3"/><circle cx="154" cy="348" r="2.2"/><circle cx="230" cy="370" r="2.4"/>
+    </g>
+    <g fill="#a9c8d2" opacity=".48">
+      <circle cx="174" cy="210" r="1.9"/><circle cx="286" cy="278" r="2.1"/><circle cx="128" cy="302" r="1.8"/>
+      <circle cx="238" cy="344" r="1.7"/><circle cx="258" cy="280" r="1.6"/><circle cx="166" cy="368" r="2.1"/>
+    </g>
+  </g>
+  <ellipse cx="210" cy="150" rx="108" ry="28" fill="#e9d8bf"/>
+  <ellipse cx="210" cy="148" rx="93" ry="21" fill="url(#nightInside)"/>
+  <ellipse cx="194" cy="144" rx="54" ry="9" fill="#547889" opacity=".5"/>
+  <path d="M111 167 C126 190 294 190 309 167" fill="none" stroke="#e8d7be" stroke-width="4" opacity=".55"/>
+  <g fill="#e8c9a7" opacity=".86">
+    <circle cx="131" cy="191" r="3.4"/><circle cx="155" cy="210" r="2.7"/><circle cx="279" cy="198" r="3.2"/>
+  </g>
+</svg>

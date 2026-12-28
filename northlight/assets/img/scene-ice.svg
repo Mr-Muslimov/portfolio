@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#030b12"/>
+      <stop offset="0.6" stop-color="#071927"/>
+      <stop offset="1" stop-color="#0d2637"/>
+    </linearGradient>
+    <linearGradient id="au3a" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7dffc4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#7dffc4" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#2fd6a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="au3b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5ac8ff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5ac8ff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#5ac8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16374e"/>
+      <stop offset="1" stop-color="#0a1c2a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="420" fill="url(#sky3)"/>
+
+  <!-- звёзды -->
+  <g fill="#e9f5ef">
+    <circle cx="80" cy="46" r="1.4" opacity="0.8"/>
+    <circle cx="200" cy="80" r="1" opacity="0.6"/>
+    <circle cx="320" cy="40" r="1.6" opacity="0.9"/>
+    <circle cx="440" cy="76" r="1" opacity="0.5"/>
+    <circle cx="560" cy="42" r="1.4" opacity="0.8"/>
+    <circle cx="140" cy="120" r="1" opacity="0.5"/>
+    <circle cx="500" cy="110" r="1.2" opacity="0.7"/>
+    <circle cx="380" cy="100" r="1" opacity="0.5"/>
+  </g>
+
+  <!-- сияние -->
+  <path d="M-20 180 C 120 50, 280 220, 420 80 S 640 140, 680 80 L 680 200 C 540 250, 420 140, 300 220 S 120 240, -20 220 Z" fill="url(#au3a)"/>
+  <path d="M-20 140 C 160 30, 320 180, 480 60 S 640 110, 680 70 L 680 140 C 540 190, 400 110, 280 180 S 100 200, -20 180 Z" fill="url(#au3b)"/>
+  <path d="M80 200 C 200 110, 340 240, 480 120 S 640 170, 660 140 L 660 190 C 520 240, 400 160, 280 230 S 140 250, 80 240 Z" fill="url(#au3a)" opacity="0.55"/>
+
+  <!-- линия горизонта -->
+  <rect x="0" y="268" width="640" height="4" fill="#1a3c55" opacity="0.8"/>
+
+  <!-- замёрзшее море -->
+  <rect x="0" y="272" width="640" height="148" fill="url(#ice)"/>
+
+  <!-- отражение сияния на льду -->
+  <path d="M120 272 L200 272 L160 420 L60 420 Z" fill="#7dffc4" opacity="0.05"/>
+  <path d="M360 272 L440 272 L480 420 L380 420 Z" fill="#7dffc4" opacity="0.06"/>
+  <path d="M520 272 L580 272 L640 420 L540 420 Z" fill="#5ac8ff" opacity="0.05"/>
+
+  <!-- трещины льда -->
+  <g stroke="#2a4d66" stroke-width="2" fill="none" opacity="0.8">
+    <path d="M0 320 L140 306 L260 330 L400 310 L540 336 L640 322"/>
+    <path d="M140 306 L120 360 L160 420"/>
+    <path d="M260 330 L240 380 L280 420"/>
+    <path d="M400 310 L430 360 L400 420"/>
+    <path d="M540 336 L520 390 L560 420"/>
+  </g>
+  <g stroke="#3a5f7a" stroke-width="1" fill="none" opacity="0.6">
+    <path d="M0 366 L180 352 L340 372 L520 354 L640 368"/>
+    <path d="M180 352 L200 400"/>
+    <path d="M340 372 L320 420"/>
+    <path d="M520 354 L500 420"/>
+  </g>
+
+  <!-- блики на льду -->
+  <g fill="#7dffc4" opacity="0.25">
+    <ellipse cx="180" cy="300" rx="30" ry="3"/>
+    <ellipse cx="420" cy="292" rx="24" ry="2.5"/>
+    <ellipse cx="540" cy="310" rx="20" ry="2"/>
+  </g>
+
+  <!-- торосы -->
+  <path d="M60 300 l30 -12 l26 14 z M480 296 l34 -14 l30 16 z" fill="#16374e"/>
+</svg>

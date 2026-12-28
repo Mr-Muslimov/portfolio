@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Тарелка «Поле»</title>
+  <desc id="desc">Глубоко-синяя тарелка с кремовой серединой и ручной росписью в виде травяного поля.</desc>
+  <defs>
+    <radialGradient id="cobaltRim" cx=".35" cy=".28" r=".86">
+      <stop offset="0" stop-color="#3f6475"/>
+      <stop offset=".55" stop-color="#264857"/>
+      <stop offset="1" stop-color="#152f3c"/>
+    </radialGradient>
+    <radialGradient id="creamField" cx=".4" cy=".32" r=".85">
+      <stop offset="0" stop-color="#fbf4e7"/>
+      <stop offset=".65" stop-color="#ecdfca"/>
+      <stop offset="1" stop-color="#d7c4a8"/>
+    </radialGradient>
+    <clipPath id="poleClip">
+      <path d="M212 54 C294 50 366 116 366 210 C370 298 304 374 214 376 C122 380 52 310 52 220 C48 130 118 54 212 54Z"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(6 210 220)">
+    <path d="M222 66 C304 62 378 128 378 222 C382 310 316 386 226 388 C134 392 64 322 64 232 C60 142 130 66 222 66Z" fill="#3a241a" opacity=".16"/>
+    <path d="M212 54 C294 50 366 116 366 210 C370 298 304 374 214 376 C122 380 52 310 52 220 C48 130 118 54 212 54Z" fill="url(#cobaltRim)"/>
+    <g clip-path="url(#poleClip)">
+      <path d="M212 54 C294 50 366 116 366 210 C370 298 304 374 214 376 C122 380 52 310 52 220 C48 130 118 54 212 54Z" fill="none" stroke="#7195a3" stroke-width="15" opacity=".25"/>
+      <path d="M210 78 C284 76 344 130 344 210 C348 286 290 350 214 350 C138 354 78 298 78 216 C74 144 132 78 210 78Z" fill="none" stroke="#f0e3ce" stroke-width="3.2" stroke-dasharray="1 12" stroke-linecap="round" opacity=".9"/>
+      <circle cx="210" cy="214" r="116" fill="#9dbfca" opacity=".25"/>
+      <circle cx="210" cy="214" r="108" fill="url(#creamField)"/>
+      <circle cx="210" cy="214" r="94" fill="none" stroke="#274a59" stroke-width="2.6" stroke-dasharray="3 9" stroke-linecap="round" opacity=".8"/>
+      <g fill="none" stroke="#284b5b" stroke-linecap="round">
+        <path d="M126 244 C148 222 164 250 186 238 C206 226 214 242 232 234 C252 224 268 234 292 216" stroke-width="5"/>
+        <path d="M142 262 C168 246 194 266 218 254 C242 242 262 254 284 242" stroke-width="3" opacity=".55"/>
+        <path d="M162 212 C168 190 164 176 154 164 M182 208 C188 180 190 170 190 154 M204 206 C204 180 212 164 222 152 M226 210 C236 188 248 176 260 168" stroke-width="4.2"/>
+        <path d="M170 194 C180 184 188 188 196 198 M196 184 C206 174 218 178 224 190 M222 188 C232 180 244 184 252 194" stroke-width="3.4"/>
+        <path d="M150 288 C176 294 200 286 222 292 C242 298 260 292 276 286" stroke-width="3.2" opacity=".6"/>
+      </g>
+      <circle cx="270" cy="162" r="19" fill="#b75a3d"/>
+      <circle cx="264" cy="156" r="5" fill="#f2c3a4" opacity=".55"/>
+      <g fill="#7a5d42" opacity=".55">
+        <circle cx="156" cy="292" r="3"/><circle cx="238" cy="300" r="2.6"/><circle cx="198" cy="170" r="2.2"/><circle cx="246" cy="268" r="2.2"/>
+      </g>
+      <g fill="#f5e7d1" opacity=".72">
+        <circle cx="116" cy="194" r="3.1"/><circle cx="290" cy="290" r="2.8"/><circle cx="300" cy="186" r="2.3"/><circle cx="134" cy="318" r="2.5"/><circle cx="322" cy="234" r="2.1"/>
+      </g>
+      <path d="M104 132 C136 94 186 82 230 88" fill="none" stroke="#9bc0ce" stroke-width="10" stroke-linecap="round" opacity=".22"/>
+    </g>
+  </g>
+</svg>

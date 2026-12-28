@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Тарелка «Круг»</title>
+  <desc id="desc">Большая обеденная тарелка с песочным ободком, терракотовым кольцом и оливковой серединой.</desc>
+  <defs>
+    <radialGradient id="plateRim" cx=".35" cy=".28" r=".85">
+      <stop offset="0" stop-color="#f4e6cf"/>
+      <stop offset=".65" stop-color="#e4cfad"/>
+      <stop offset="1" stop-color="#c5a780"/>
+    </radialGradient>
+    <radialGradient id="oliveField" cx=".38" cy=".3" r=".8">
+      <stop offset="0" stop-color="#778064"/>
+      <stop offset=".55" stop-color="#5e684f"/>
+      <stop offset="1" stop-color="#444d3b"/>
+    </radialGradient>
+    <linearGradient id="clayRing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cb7050"/>
+      <stop offset="1" stop-color="#9c442d"/>
+    </linearGradient>
+    <clipPath id="plateClip">
+      <path d="M210 52 C296 48 368 118 366 208 C370 300 306 374 214 376 C120 380 50 312 52 220 C48 128 118 52 210 52Z"/>
+    </clipPath>
+  </defs>
+  <g transform="rotate(-7 210 220)">
+    <path d="M210 64 C298 60 372 130 370 222 C374 314 310 388 220 390 C124 394 52 326 54 234 C50 140 120 64 210 64Z" fill="#3a241a" opacity=".15"/>
+    <path d="M210 52 C296 48 368 118 366 208 C370 300 306 374 214 376 C120 380 50 312 52 220 C48 128 118 52 210 52Z" fill="url(#plateRim)"/>
+    <g clip-path="url(#plateClip)">
+      <path d="M210 52 C296 48 368 118 366 208 C370 300 306 374 214 376 C120 380 50 312 52 220 C48 128 118 52 210 52Z" fill="none" stroke="#fbf1df" stroke-width="16" opacity=".42"/>
+      <path d="M210 78 C284 76 344 132 342 210 C346 288 290 350 214 350 C136 354 78 298 78 216 C74 144 132 78 210 78Z" fill="none" stroke="url(#clayRing)" stroke-width="22"/>
+      <path d="M210 68 C287 66 355 126 353 210 C356 292 296 360 214 360 C134 364 68 304 70 218 C66 138 128 68 210 68Z" fill="none" stroke="#fff1dc" stroke-width="3.5" stroke-dasharray="2 13" stroke-linecap="round" opacity=".85"/>
+      <circle cx="210" cy="214" r="112" fill="#d8c09e"/>
+      <circle cx="210" cy="214" r="105" fill="url(#oliveField)"/>
+      <circle cx="210" cy="214" r="89" fill="none" stroke="#ead5b7" stroke-width="2.6" stroke-dasharray="1 11" stroke-linecap="round" opacity=".8"/>
+      <circle cx="210" cy="214" r="40" fill="none" stroke="#efe0c6" stroke-width="3" opacity=".78"/>
+      <circle cx="210" cy="214" r="23" fill="#b95b3e"/>
+      <circle cx="203" cy="207" r="6" fill="#e9a17d" opacity=".55"/>
+      <g fill="#d2d7c1" opacity=".65">
+        <circle cx="158" cy="268" r="3.2"/><circle cx="254" cy="176" r="2.6"/><circle cx="270" cy="272" r="2.9"/><circle cx="170" cy="164" r="2.3"/><circle cx="291" cy="220" r="2.1"/>
+      </g>
+      <g fill="#333a2d" opacity=".5">
+        <circle cx="138" cy="230" r="2.2"/><circle cx="240" cy="300" r="2.5"/><circle cx="206" cy="150" r="1.8"/><circle cx="276" cy="236" r="1.9"/>
+      </g>
+      <path d="M112 142 C144 102 192 86 238 88" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity=".3"/>
+      <path d="M86 286 C110 326 152 350 198 354" fill="none" stroke="#7c5b3e" stroke-width="12" stroke-linecap="round" opacity=".12"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Чашка «Какао»</title>
+  <desc id="desc">Терракотовая чашка на блюдце с кремовой каймой и тонким ручным узором.</desc>
+  <defs>
+    <linearGradient id="cocoaBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d68662"/>
+      <stop offset=".5" stop-color="#b75a3d"/>
+      <stop offset="1" stop-color="#8f3d29"/>
+    </linearGradient>
+    <linearGradient id="saucerG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e6d1"/>
+      <stop offset="1" stop-color="#d2bb9a"/>
+    </linearGradient>
+    <radialGradient id="drinkG" cx=".4" cy=".3" r=".8">
+      <stop offset="0" stop-color="#9a593e"/>
+      <stop offset=".55" stop-color="#6d3c2b"/>
+      <stop offset="1" stop-color="#4d291f"/>
+    </radialGradient>
+    <clipPath id="cocoaClip">
+      <path d="M120 166 C122 228 126 286 153 324 C179 357 241 357 267 324 C294 286 298 228 300 166 Z"/>
+    </clipPath>
+  </defs>
+  <ellipse cx="214" cy="389" rx="154" ry="22" fill="#3a241a" opacity=".16"/>
+  <ellipse cx="210" cy="354" rx="158" ry="35" fill="#b49b7c"/>
+  <ellipse cx="210" cy="345" rx="158" ry="35" fill="url(#saucerG)"/>
+  <ellipse cx="210" cy="343" rx="112" ry="22" fill="#c6aa87"/>
+  <ellipse cx="210" cy="344" rx="111" ry="21" fill="none" stroke="#a85137" stroke-width="4" opacity=".75"/>
+  <ellipse cx="210" cy="346" rx="72" ry="14" fill="#8d6c53" opacity=".24"/>
+  <path d="M294 188 C350 172 362 256 294 272" fill="none" stroke="#8e3b28" stroke-width="30" stroke-linecap="round"/>
+  <path d="M294 188 C350 172 362 256 294 272" fill="none" stroke="#c16a4c" stroke-width="22" stroke-linecap="round"/>
+  <path d="M303 188 C339 184 346 232 301 255" fill="none" stroke="#efb697" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  <path d="M120 166 C122 228 126 286 153 324 C179 357 241 357 267 324 C294 286 298 228 300 166 Z" fill="url(#cocoaBody)"/>
+  <g clip-path="url(#cocoaClip)">
+    <path d="M134 160 C136 230 140 290 164 332" fill="none" stroke="#f5c1a1" stroke-width="16" opacity=".3" stroke-linecap="round"/>
+    <path d="M288 180 C286 248 280 300 258 336" fill="none" stroke="#6f2f20" stroke-width="22" opacity=".2" stroke-linecap="round"/>
+    <path d="M114 300 C156 318 258 320 304 296 L304 366 L114 366 Z" fill="#a64d34" opacity=".55"/>
+    <path d="M128 238 C155 248 174 230 197 238 C221 246 232 238 247 232 C265 225 279 235 294 228" fill="none" stroke="#f0d5b7" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#f3dcc2" opacity=".8">
+      <circle cx="160" cy="266" r="3.2"/><circle cx="190" cy="272" r="2.4"/><circle cx="224" cy="266" r="3"/><circle cx="252" cy="272" r="2.4"/>
+      <circle cx="176" cy="306" r="2.1"/><circle cx="236" cy="306" r="2.1"/>
+    </g>
+    <g fill="#743523" opacity=".42">
+      <circle cx="150" cy="202" r="2.1"/><circle cx="276" cy="264" r="2.3"/><circle cx="206" cy="316" r="1.9"/><circle cx="260" cy="204" r="1.8"/>
+    </g>
+  </g>
+  <ellipse cx="210" cy="166" rx="91" ry="23" fill="#f0dcc2"/>
+  <ellipse cx="210" cy="165" rx="77" ry="17" fill="#7b4330"/>
+  <ellipse cx="210" cy="166" rx="67" ry="13" fill="url(#drinkG)"/>
+  <path d="M190 164 C198 158 222 158 231 163 C223 170 200 171 190 164Z" fill="#d9ad87" opacity=".55"/>
+  <ellipse cx="210" cy="166" rx="91" ry="23" fill="none" stroke="#8f3e2b" stroke-width="3" opacity=".55"/>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440" role="img" aria-labelledby="title desc">
+  <title id="title">Набор «На двоих»</title>
+  <desc id="desc">Подарочный набор: две кружки, песочная и кобальтовая, и небольшое блюдо с терракотовым ободком.</desc>
+  <defs>
+    <linearGradient id="setSand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f3e2c6"/>
+      <stop offset=".55" stop-color="#dcc09a"/>
+      <stop offset="1" stop-color="#bd946c"/>
+    </linearGradient>
+    <linearGradient id="setNight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3c5e6d"/>
+      <stop offset=".55" stop-color="#254553"/>
+      <stop offset="1" stop-color="#172f3c"/>
+    </linearGradient>
+    <linearGradient id="setPlate" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6ead7"/>
+      <stop offset="1" stop-color="#d6bf9d"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="212" cy="399" rx="170" ry="22" fill="#3a241a" opacity=".16"/>
+  <g transform="rotate(-6 210 198)">
+    <circle cx="222" cy="210" r="112" fill="#3a241a" opacity=".13"/>
+    <circle cx="210" cy="198" r="112" fill="url(#setPlate)"/>
+    <circle cx="210" cy="198" r="103" fill="none" stroke="#b4583b" stroke-width="10"/>
+    <circle cx="210" cy="198" r="88" fill="#e3cfb0"/>
+    <circle cx="210" cy="198" r="84" fill="none" stroke="#284956" stroke-width="3" stroke-dasharray="2 11" stroke-linecap="round" opacity=".8"/>
+    <circle cx="210" cy="198" r="44" fill="none" stroke="#b4583b" stroke-width="3.2" opacity=".8"/>
+    <circle cx="210" cy="198" r="12" fill="#b4583b" opacity=".9"/>
+    <path d="M140 142 C164 118 196 106 228 108" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" opacity=".35"/>
+  </g>
+  <path d="M84 254 C28 234 18 318 86 333" fill="none" stroke="#a88059" stroke-width="36" stroke-linecap="round"/>
+  <path d="M84 254 C28 234 18 318 86 333" fill="none" stroke="url(#setSand)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M80 250 C80 302 84 340 107 365 C128 388 164 388 184 363 C202 338 204 298 202 248 Z" fill="url(#setSand)"/>
+  <path d="M87 250 C86 304 91 342 112 363" fill="none" stroke="#fff5e3" stroke-width="10" stroke-linecap="round" opacity=".36"/>
+  <path d="M90 352 C114 364 168 366 196 350" fill="none" stroke="#b4583b" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <ellipse cx="143" cy="248" rx="60" ry="16" fill="#ecd7b8"/>
+  <ellipse cx="143" cy="248" rx="60" ry="16" fill="none" stroke="#ae5237" stroke-width="6"/>
+  <ellipse cx="143" cy="247" rx="48" ry="11" fill="#91452f"/>
+  <g fill="#8c6748" opacity=".48">
+    <circle cx="126" cy="302" r="2.4"/><circle cx="172" cy="318" r="2"/><circle cx="158" cy="286" r="1.7"/><circle cx="111" cy="326" r="1.8"/>
+  </g>
+  <path d="M336 262 C392 244 402 328 336 345" fill="none" stroke="#142c38" stroke-width="36" stroke-linecap="round"/>
+  <path d="M336 262 C392 244 402 328 336 345" fill="none" stroke="url(#setNight)" stroke-width="27" stroke-linecap="round"/>
+  <path d="M337 260 C342 312 336 348 318 369 C298 391 264 391 244 366 C226 342 222 306 220 260 Z" fill="url(#setNight)"/>
+  <path d="M235 264 C234 312 240 348 260 370" fill="none" stroke="#91b5c2" stroke-width="11" stroke-linecap="round" opacity=".28"/>
+  <path d="M227 332 C252 344 290 344 328 330" fill="none" stroke="#ecdcc5" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="279" cy="260" rx="60" ry="16" fill="#eadac2"/>
+  <ellipse cx="279" cy="259" rx="48" ry="11" fill="#18323f"/>
+  <ellipse cx="264" cy="256" rx="26" ry="5" fill="#668895" opacity=".45"/>
+  <g fill="#f4e6d1" opacity=".85">
+    <circle cx="256" cy="306" r="2.6"/><circle cx="306" cy="302" r="2.3"/><circle cx="286" cy="368" r="2"/><circle cx="240" cy="352" r="1.7"/>
+  </g>
+</svg>
