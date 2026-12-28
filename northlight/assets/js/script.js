@@ -328,14 +328,7 @@
   if (canvas) {
     var ctx = canvas.getContext('2d');
 
-    function resize() {
-      canvas.width = canvas.offsetWidth;
-      canvas.height = canvas.offsetHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize);
-
-    // Полосы сияния: плавно движущиеся вертикальные градиентные ленты
+    // Полосы сияния: вертикальные градиентные ленты (рисуются один раз)
     var ribbons = [
       { x: 0.25, width: 0.16, hue: [125, 255, 196], speed: 0.00006, phase: 0 },
       { x: 0.5, width: 0.22, hue: [47, 214, 160], speed: 0.00004, phase: 2 },
@@ -371,18 +364,21 @@
       ctx.fill();
     }
 
-    function frame(time) {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      ribbons.forEach(function (r) { drawRibbon(r, time); });
-      requestAnimationFrame(frame);
-    }
-
-    if (reducedMotion) {
-      // Статичный кадр без анимации
+    function drawStatic() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
       ribbons.forEach(function (r) { drawRibbon(r, 0); });
-    } else {
-      requestAnimationFrame(frame);
     }
+
+    function resize() {
+      canvas.width = canvas.offsetWidth;
+      canvas.height = canvas.offsetHeight;
+      drawStatic();
+    }
+    resize();
+    window.addEventListener('resize', resize);
+
+    // Canvas статичен: плавное движение даёт только CSS-анимация opacity
+    // (aurora-breathe), поэтому нет перерисовки кадров и дёрганья.
+    // При prefers-reduced-motion анимация отключается в styles.css.
   }
 })();
