@@ -634,6 +634,10 @@ h2 {
   transition: transform 0.5s ease;
 }
 
+.lac-shot {
+  background: #09090b;
+}
+
 .vibrant-shot {
   display: grid;
   place-items: center;
@@ -687,7 +691,8 @@ h2 {
     aspect-ratio: 4 / 5;
   }
 
-  .project-shot--wide {
+  .project-shot--wide,
+  .lac-shot {
     min-height: 0;
     aspect-ratio: 16 / 10;
   }
